@@ -21,3 +21,5 @@ By following the next steps you should be able to create an entire laravel-proje
    1. Run ‘docker-compose exec app php artisan vendor:publish --provider="BeyondCode\LaravelWebSockets\WebSocketsServiceProvider" --tag="migrations"'
    1. Run ‘docker-compose exec app php artisan vendor:publish --provider="BeyondCode\LaravelWebSockets\WebSocketsServiceProvider" --tag="config"'
    1. Run 'docker-compose exec app php artisan migrate'
+1. Navigate to 'http://localhost/laravel-websockets'
+   1. Click connect
