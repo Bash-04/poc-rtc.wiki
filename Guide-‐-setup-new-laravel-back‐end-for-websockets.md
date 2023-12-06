@@ -18,6 +18,6 @@ By following the next steps you should be able to create an entire laravel-proje
    1. Run ‘composer require beyondcode/Laravel-websockets -w’
    1. Run ‘docker-compose up --build -d’
    1. Run ‘docker-compose exec app composer i’
-   1. Run ‘docker-compose exec app php artisan vendor:publish --provider=”BeyondCode\LaravelWeb-Sockets\WebSocketsServiceProvider” –tag="migrations"'
-   1. Run ‘docker-compose exec app php artisan vendor:publish --provider=”BeyondCode\LaravelWeb-Sockets\WebSocketsServiceProvider” –tag="config"'
+   1. Run ‘docker-compose exec app php artisan vendor:publish --provider="BeyondCode\LaravelWebSockets\WebSocketsServiceProvider" --tag="migrations"'
+   1. Run ‘docker-compose exec app php artisan vendor:publish --provider="BeyondCode\LaravelWebSockets\WebSocketsServiceProvider" --tag="config"'
    1. Run 'docker-compose exec app php artisan migrate'
