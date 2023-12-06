@@ -1,0 +1,22 @@
+# Setup guide
+By following the next steps you should be able to create an entire laravel-project with working web sockets.
+
+1. Make sure you’ve downloaded composer
+   1. Download: https://getcomposer.org/Composer-Setup.exe 
+1. Copy/create the following files into your Laravel project
+   1. dockerfile: https://github.com/Bash-04/poc-rtc/blob/main/RTC-Laravel/dockerfile
+   1. docker-compose.yml: https://github.com/Bash-04/poc-rtc/blob/main/RTC-Laravel/docker-compose.yml 
+      1. ‘container_name’ is allowed to be changed to your preferred naming scheme
+   1. nginx.conf: https://github.com/Bash-04/poc-rtc/blob/main/RTC-Laravel/nginx.conf 
+   1. /config/broadcasting.php: https://github.com/Bash-04/poc-rtc/blob/main/RTC-Laravel/config/broadcasting.php 
+   1. /config/app.php: https://github.com/Bash-04/poc-rtc/blob/main/RTC-Laravel/config/app.php 
+   1. copy to ‘.env’: https://github.com/Bash-04/poc-rtc/blob/main/RTC-Laravel/.env.example 
+1. Open the terminal and change directory to your Laravel project
+   1. Run ‘docker-compose up --build -d’
+   1. Run ‘docker-compose exec app composer i’
+   1. Run ‘docker-compose exec app composer require beyondcode/Laravel-websockets’
+   1. Run ‘docker-compose exec app composer require pusher/pusher-php-server’
+   1. Run ‘docker-compose exec app composer i’
+   1. Run ‘docker-compose exec app php artisan vendor:publish --provider=”BeyondCode\LaravelWeb-Sockets\WebSocketsServiceProvider” –tag=”migrations”
+   1. Run ‘docker-compose exec app php artisan vendor:publish --provider=”BeyondCode\LaravelWeb-Sockets\WebSocketsServiceProvider” –tag=”config”
+   1. Run 'docker-compose exec app php artisan migrate'
