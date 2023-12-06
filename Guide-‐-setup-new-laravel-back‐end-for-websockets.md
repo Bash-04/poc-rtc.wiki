@@ -1,5 +1,6 @@
 # Setup guide
 By following the next steps you should be able to create an entire laravel-project with working web sockets.
+These websockets run with the help of <a href="https://beyondco.de/docs/laravel-websockets/getting-started/installation">BeyondCode Websockets</a> and Pusher.
 
 1. Make sure you’ve downloaded composer
    1. Download: https://getcomposer.org/Composer-Setup.exe 
